@@ -1,8 +1,8 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Francisco%20Rocha&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Data%20%7C%20Analytics%20%7C%20BI&descAlignY=65&descSize=18)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0891b2&height=230&section=header&text=Francisco%20Rocha&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Engenharia%20de%20Dados%20%7C%20Analytics%20%7C%20BI&descSize=20&descAlignY=58)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C5364&center=true&vCenter=true&width=500&lines=Bem-vindo(a)+ao+meu+GitHub;Transformando+dados+em+decis%C3%B5es;Python+%7C+SQL+%7C+BI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=700&lines=Python+%7C+SQL+%7C+PostgreSQL;Airflow+%7C+Databricks+%7C+dbt;AWS+Lambda+%7C+Step+Functions;Power+BI+%7C+Tableau;Transformando+dados+em+decis%C3%B5es)](https://git.io/typing-svg)
 
 </div>
 
